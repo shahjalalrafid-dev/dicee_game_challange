@@ -1,0 +1,43 @@
+body{
+    font-family: "Yesteryear";
+    
+}
+body h1{
+    text-align: center;
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+h4{
+    font-size: 35px;
+}
+.player{
+    display: flex;
+    justify-content: center;
+    column-gap: 50px;
+}
+.dice{
+    display: flex;
+    column-gap: 50px;
+    justify-content: center;
+    
+}
+/* .dice1, .dice2{
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    border-radius: 10px;
+}
+.dice1, .dice2{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+    align-items: center;
+   
+     */
+
+/* .ball{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: antiquewhite;
+} */
